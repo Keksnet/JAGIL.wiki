@@ -1,7 +1,7 @@
 # Json GUI Format
 
 The Json GUI format that can be used to create a GUI from a json file.
-It can also be used together with [template_items](template_items.md).
+It can also be used together with [template_items](template_items).
 
 First a simple json file that I will explain in detail:
 ```json
@@ -20,7 +20,7 @@ First a simple json file that I will explain in detail:
       ],
       "enchantments": [
         {
-          "id": "ARROW_DAMAGE",
+          "name": "ARROW_DAMAGE",
           "level": 1
         }
       ]
@@ -82,7 +82,7 @@ Additionally, it **can** contain the following fields:
 ## Enchantment
 
 An enchantment object **has to** contain the following fields:
-- `id`: The id of the enchantment. This **has to** be a value of the `org.bukkit.enchantments.Enchantment` enum.
+- `name`: The id of the enchantment. This **has to** be a value of the `org.bukkit.enchantments.Enchantment` enum.
 - `level`: The level of the enchantment. (usually between 1 and 255)
 
 *All of these fields are required.*

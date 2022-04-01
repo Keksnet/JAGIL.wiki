@@ -93,3 +93,5 @@ An enchantment object **has to** contain the following fields:
 A fill object **has to** contain the following fields:
 - `from`: the starting slot.
 - `to`: the end slot.
+
+*All of these fields are required.*

@@ -74,6 +74,7 @@ Additionally, it **can** contain the following fields:
 - `lore`: A list of strings that will be displayed as lore.
 - `enchantments`: A list of enchantment objects.
 - `fillTo`: An integer that defines the last slot in a range of slots that will be filled with the item.
+- `fill`: A array that contains fill objects and/or json ints (the slot ids).
 - `base64`: A base64 encoded string that will be used as the head of the player head item.
 - `modelData`: An integer that defines the custom model data of the block state.
 
@@ -86,3 +87,9 @@ An enchantment object **has to** contain the following fields:
 - `level`: The level of the enchantment. (usually between 1 and 255)
 
 *All of these fields are required.*
+
+## Fill
+
+A fill object **has to** contain the following fields:
+- `from`: the starting slot.
+- `to`: the end slot.

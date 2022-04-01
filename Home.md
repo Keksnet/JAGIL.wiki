@@ -1,3 +1,3 @@
 Welcome to the JAGIL wiki!
 
-[JSON GUI Format](json)
+[JSON GUI Format](Json-GUI-Format)

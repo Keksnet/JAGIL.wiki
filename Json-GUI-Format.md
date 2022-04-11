@@ -1,9 +1,9 @@
 # Json GUI Format
 
-The Json GUI format that can be used to create a GUI from a json file.
-It can also be used together with [template_items](template_items).
+The Json GUI format can be used to create a GUI from a json file.
+It can also be used together with [template Items](template-Items).
 
-First a simple json file that I will explain in detail:
+First I will explain a simple json file in detail:
 ```json
 {
   "name": "My GUI",
